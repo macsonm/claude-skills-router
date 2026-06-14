@@ -1,0 +1,18 @@
+# Kubernetes -> стейджинг Kubernetes/skills
+analyzing-kubernetes-audit-logs
+auditing-kubernetes-cluster-rbac
+detecting-privilege-escalation-in-kubernetes-pods
+implementing-container-network-policies-with-calico
+implementing-kubernetes-network-policy-with-calico
+implementing-kubernetes-pod-security-standards
+implementing-network-policies-for-kubernetes
+implementing-opa-gatekeeper-for-policy-enforcement
+implementing-pod-security-admission-controller
+implementing-rbac-hardening-for-kubernetes
+implementing-runtime-security-with-tetragon
+performing-kubernetes-cis-benchmark-with-kube-bench
+performing-kubernetes-etcd-security-assessment
+performing-kubernetes-penetration-testing
+scanning-kubernetes-manifests-with-kubesec
+securing-helm-chart-deployments
+securing-kubernetes-on-cloud

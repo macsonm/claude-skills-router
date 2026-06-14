@@ -1,0 +1,20 @@
+# Cryptography -> стейджинг Cryptography/skills
+analyzing-tls-certificate-transparency-logs
+auditing-tls-certificate-transparency-logs
+configuring-certificate-authority-with-openssl
+configuring-hsm-for-key-storage
+configuring-tls-1-3-for-secure-communications
+implementing-aes-encryption-for-data-at-rest
+implementing-digital-signatures-with-ed25519
+implementing-disk-encryption-with-bitlocker
+implementing-end-to-end-encryption-for-messaging
+implementing-log-integrity-with-blockchain
+implementing-rsa-key-pair-management
+implementing-zero-knowledge-proof-for-authentication
+performing-cryptographic-audit-of-application
+performing-hardware-security-module-integration
+performing-post-quantum-cryptography-migration
+performing-ssl-certificate-lifecycle-management
+performing-ssl-stripping-attack
+performing-ssl-tls-inspection-configuration
+performing-ssl-tls-security-assessment

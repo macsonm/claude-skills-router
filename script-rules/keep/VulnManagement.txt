@@ -1,0 +1,23 @@
+# VulnManagement -> стейджинг VulnManagement/skills
+building-vulnerability-aging-and-sla-tracking
+building-vulnerability-dashboard-with-defectdojo
+building-vulnerability-exception-tracking-system
+building-vulnerability-scanning-workflow
+implementing-attack-surface-management
+implementing-epss-score-for-vulnerability-prioritization
+implementing-patch-management-workflow
+implementing-rapid7-insightvm-for-scanning
+implementing-threat-modeling-with-mitre-attack
+implementing-vulnerability-management-with-greenbone
+implementing-vulnerability-remediation-sla
+performing-agentless-vulnerability-scanning
+performing-asset-criticality-scoring-for-vulns
+performing-authenticated-scan-with-openvas
+performing-authenticated-vulnerability-scan
+performing-cve-prioritization-with-kev-catalog
+performing-endpoint-vulnerability-remediation
+performing-threat-modeling-with-owasp-threat-dragon
+performing-vulnerability-scanning-with-nessus
+prioritizing-vulnerabilities-with-cvss-scoring
+scanning-infrastructure-with-nessus
+triaging-vulnerabilities-with-ssvc-framework

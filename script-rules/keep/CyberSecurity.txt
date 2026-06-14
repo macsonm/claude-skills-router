@@ -1,0 +1,23 @@
+# CyberSecurity -> стейджинг CyberSecurity/skills (общий ХАБ).
+# @ИмяСписка включает другой keep-список целиком.
+# Хаб = объединение всех доменных проектов.
+
+@Docker
+@Kubernetes
+@CI-CD
+@Cloud
+@Pentest
+@SOC
+@IR
+@MalwareAnalysis
+@ThreatIntel
+@IAM
+@NetworkSecurity
+@Cryptography
+@OT-ICS
+@Mobile
+@Phishing
+@Ransomware
+@WebAppSec
+@VulnManagement
+@Compliance

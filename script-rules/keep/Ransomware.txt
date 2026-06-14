@@ -1,0 +1,20 @@
+# Ransomware -> стейджинг Ransomware/skills
+analyzing-ransomware-encryption-mechanisms
+analyzing-ransomware-leak-site-intelligence
+analyzing-ransomware-network-indicators
+analyzing-ransomware-payment-wallets
+building-ransomware-playbook-with-cisa-framework
+building-soc-playbook-for-ransomware
+deploying-decoy-files-for-ransomware-detection
+deploying-ransomware-canary-files
+detecting-ransomware-encryption-behavior
+detecting-ransomware-precursors-in-network
+implementing-anti-ransomware-group-policy
+implementing-ransomware-backup-strategy
+implementing-ransomware-kill-switch-detection
+investigating-ransomware-attack-artifacts
+performing-ransomware-response
+performing-ransomware-tabletop-exercise
+recovering-from-ransomware-attack
+reverse-engineering-ransomware-encryption-routine
+testing-ransomware-recovery-procedures

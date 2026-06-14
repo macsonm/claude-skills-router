@@ -1,0 +1,13 @@
+# Compliance -> стейджинг Compliance/skills
+hardening-linux-endpoint-with-cis-benchmark
+hardening-windows-endpoint-with-cis-benchmark
+implementing-data-loss-prevention-with-microsoft-purview
+implementing-endpoint-dlp-controls
+implementing-gdpr-data-protection-controls
+implementing-gdpr-data-subject-access-request
+implementing-iso-27001-information-security-management
+implementing-nerc-cip-compliance-controls
+implementing-pci-dss-compliance-controls
+performing-nist-csf-maturity-assessment
+performing-privacy-impact-assessment
+performing-soc2-type2-audit-preparation

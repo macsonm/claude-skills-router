@@ -1,0 +1,26 @@
+# CI-CD -> стейджинг CI-CD/skills
+analyzing-sbom-for-supply-chain-vulnerabilities
+analyzing-supply-chain-malware-artifacts
+building-automated-malware-submission-pipeline
+building-devsecops-pipeline-with-gitlab-ci
+building-ioc-defanging-and-sharing-pipeline
+building-ioc-enrichment-pipeline-with-opencti
+detecting-supply-chain-attacks-in-ci-cd
+hunting-for-supply-chain-compromise
+implementing-code-signing-for-artifacts
+implementing-devsecops-security-scanning
+implementing-fuzz-testing-in-cicd-with-aflplusplus
+implementing-github-advanced-security-for-code-scanning
+implementing-infrastructure-as-code-security-scanning
+implementing-policy-as-code-with-open-policy-agent
+implementing-secret-scanning-with-gitleaks
+implementing-secrets-scanning-in-ci-cd
+implementing-semgrep-for-custom-sast-rules
+implementing-sigstore-for-software-signing
+implementing-supply-chain-security-with-in-toto
+integrating-dast-with-owasp-zap-in-pipeline
+integrating-sast-into-github-actions-pipeline
+performing-sca-dependency-scanning-with-snyk
+performing-supply-chain-attack-simulation
+scanning-containers-with-trivy-in-cicd
+securing-github-actions-workflows

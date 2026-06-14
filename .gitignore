@@ -1,0 +1,17 @@
+# скачанные скилы и кэш репозитория — не коммитим
+0.source/skills/
+.cache/
+
+# сгенерированный вывод
+output/Projects/
+output/state/known-skills.txt
+output/all-skills.txt
+output/new-skills.txt
+output/removed-skills.txt
+output/unassigned.txt
+
+# системное
+.DS_Store
+!0.source/skills/.gitkeep
+!output/state/.gitkeep
+!output/.gitkeep

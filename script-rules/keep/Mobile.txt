@@ -1,0 +1,17 @@
+# Mobile -> стейджинг Mobile/skills
+analyzing-android-malware-with-apktool
+analyzing-ios-app-security-with-objection
+conducting-mobile-app-penetration-test
+detecting-mobile-malware-behavior
+exploiting-deeplink-vulnerabilities
+exploiting-insecure-data-storage-in-mobile
+implementing-mobile-application-management
+intercepting-mobile-traffic-with-burpsuite
+performing-android-app-static-analysis-with-mobsf
+performing-dynamic-analysis-of-android-app
+performing-ios-app-security-assessment
+performing-mobile-app-certificate-pinning-bypass
+reverse-engineering-android-malware-with-jadx
+reverse-engineering-ios-app-with-frida
+testing-android-intents-for-vulnerabilities
+testing-mobile-api-authentication

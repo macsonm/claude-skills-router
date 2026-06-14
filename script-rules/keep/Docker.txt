@@ -1,0 +1,18 @@
+# Docker -> стейджинг Docker/skills
+analyzing-docker-container-forensics
+detecting-container-drift-at-runtime
+detecting-container-escape-attempts
+detecting-container-escape-with-falco-rules
+hardening-docker-containers-for-production
+hardening-docker-daemon-configuration
+implementing-aqua-security-for-container-scanning
+implementing-container-image-minimal-base-with-distroless
+implementing-image-provenance-verification-with-cosign
+performing-container-escape-detection
+performing-container-image-hardening
+performing-container-security-scanning-with-trivy
+performing-docker-bench-security-assessment
+scanning-container-images-with-grype
+scanning-docker-images-with-trivy
+securing-container-registry-images
+securing-container-registry-with-harbor
